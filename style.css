@@ -129,7 +129,18 @@
     justify-content: center;
     gap: 24px
 }
-
+.whole-email-page {
+    display:flex;
+    flex-direction: column;
+}
+.main-home-page {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 24px
+}
 /*~~~~~~Account Page~~~~~~*/
 .update_info_button {
     display: inline-block;
@@ -168,6 +179,7 @@
     display: flex;
     flex-direction: column;
     gap: 30px;
+    padding: 20px;
 }
 
 /*~~~~~~Report Page~~~~~~*/
@@ -268,16 +280,13 @@
 
 .leader_table{
     margin-top: 15px;
-    justify-self: center;
-    justify-items: center;
     border: 2px solid black;
-    
+    margin-inline: auto;
     border-collapse: collapse;
 }
 
 .leader_tr{
     border: 2px solid black;
-    
     align-items: center;
 }
 
@@ -348,4 +357,15 @@
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     border-radius: 20px;
     margin: 100px auto;
+}
+
+.database_button{
+    background-color: #EDECE6;
+    box-shadow: 10px 10px;
+    font-size: larger;
+    width: 225px;
+    height: 55px;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 5px;
 }
